@@ -13,15 +13,19 @@ Linux is used in every field: In Virtualization, Cloud Computing, Containers, Ku
 
     exit
 
+**Or the below command can also be used to exit from the terminal**
+
     logout
 
 **There is a shortcut to exit from the terminal**
 
-    press ctrl + d 
+**press ctrl + d **
 
 **The below command checks whether a server is active (up and running or not by sending an ICMP request to the destination server.)**
 
     ping servera
+
+
 
     
 
